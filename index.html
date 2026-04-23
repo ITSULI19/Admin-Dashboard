@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>admin dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="normalize.css">
+</head>
+<body>
+    <header>
+        
+        <form action="/search" method="get" class="search-form">
+            <input type="search" placeholder="Search" aria-label="Buscar">
+        </form>
+
+        <div class="user-actions">
+            <button type="button" class="notifications-button">
+            Notificaciones
+            </button>
+            
+            <div class="user-profile">
+            <span class="user-name">perfil</span>
+            </div>
+        </div>
+
+    </header>
+
+    <aside>
+        
+        <div class="avatar-container"></div>
+
+        <ul>
+            <li class="active">Dashboard</li>
+            <li>Projects</li>
+            <li>Clients</li>
+            <li>Finances</li>
+            <li>Schedule</li>
+        </ul>
+
+    </aside>
+
+    <main>
+        <header>
+            <section class="welcome">
+            <h1>Welcome back, Alex Rivera (@alexrivera)</h1>
+            <nav class="quick-actions">
+                <button type="button">New Project</button>
+                <button type="button">Invoicing</button>
+                <button type="button">Log Hours</button>
+            </nav>
+            </section>
+
+            <section class="earnings-summary">
+            <h2>Earnings Overview</h2>
+            <p>Oct Earnings: $4,500 (75% of goal)</p>
+            <progress value="75" max="100"></progress>
+            </section>
+        </header>
+
+        <section class="active-projects">
+            <h2>Active Projects</h2>
+            
+            <div class="project-grid">
+            <article class="project-card">
+                <h3>E-commerce Redesign</h3>
+                <span>In Progress</span>
+                <progress value="75" max="100">75%</progress>
+                <p>Due: Oct 25</p>
+                <p>Client: Apex Solutions</p>
+            </article>
+
+            <article class="project-card">
+                <h3>Mobile App Development</h3>
+                <span>Awaiting Feedback</span>
+                <progress value="40" max="100">40%</progress>
+                <p>Due: Nov 15</p>
+                <p>Client: TechStream</p>
+            </article>
+
+            <article class="project-card">
+                <h3>Website Migration</h3>
+                <span>In Progress</span>
+                <progress value="90" max="100">90%</progress>
+                <p>Due: Oct 10</p>
+                <p>Client: GreenLeaf Systems</p>
+            </article>
+            </div>
+        </section>
+
+        <section class="sidebar-content">
+            <div class="deadlines">
+            <h2>Upcoming Deadlines</h2>
+            <ul>
+                <li>
+                <strong>Q3 Financial Report</strong>
+                <span>Today</span>
+                </li>
+                <li>
+                <strong>Client Meeting - Apex</strong>
+                <span>This Week</span>
+                </li>
+                <li>
+                <strong>Website Launch - GreenLeaf</strong>
+                <span>Oct 10</span>
+                </li>
+            </ul>
+            </div>
+
+            <div class="activity">
+            <h2>Client Activity</h2>
+            <ul>
+                <li>
+                <strong>@apexsolutions</strong>
+                <p>Approved design mockups</p>
+                </li>
+                <li>
+                <strong>@techstream</strong>
+                <p>Added new feature request</p>
+                </li>
+                <li>
+                <strong>@greenleafsystems</strong>
+                <p>Sent final content for migration</p>
+                </li>
+            </ul>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+            
+            <h4>admin dashboard</h4>
+            <p>Transformando ideas en soluciones digitales de alta calidad.</p>
+            </div>
+
+    </footer>
+</body>
+</html>
