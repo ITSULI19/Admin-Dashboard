@@ -19,22 +19,36 @@
 /*body*/
 body{
     background-color: var(--background-dark);
+    /*grid*/
+    display: grid;
+    min-height: 100vh;
+    gap: 1rem;
+
+    grid-template-columns: 4fr 1fr;
+    grid-template-rows: auto 1fr auto;
+    grid-template-areas: 
+    "header header"
+    "main   aside"
+    "footer aside";
 }
 
 /*header*/
 header{
+    grid-area: header;
     color: var(--text-white);
     font: var(--style-body);
 }
 
 /*aside*/
 aside{
+    grid-area: aside;
     color: var(--text-white);
     font: var(--style-body);
 }
 
 /*main*/
 main{
+    grid-area: main;
     color: var(--text-white);
     font: var(--style-body);
 }
@@ -50,6 +64,7 @@ main > h3{
 
 /*footer*/
 footer{
+    grid-area: footer;
     font: var(--style-body);
     color: var(--text-white);
 }
